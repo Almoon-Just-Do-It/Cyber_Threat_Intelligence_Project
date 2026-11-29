@@ -1,0 +1,74 @@
+Cyber Threat Intelligence - Multi-label Text Classification
+Decision threshold: 0.35
+
+===== TEST SET =====
+Micro F1: 0.5661
+Macro F1: 0.5620
+Micro Precision: 0.4382
+Micro Recall: 0.7993
+Hamming Loss: 0.0508
+
+                precision    recall  f1-score   support
+
+        DOMAIN       0.30      0.43      0.35         7
+         EMAIL       1.00      0.40      0.57         5
+      FILEPATH       0.41      0.74      0.53        39
+          IPV4       0.54      0.58      0.56        12
+ Infrastucture       0.33      0.33      0.33         6
+           MD5       0.27      0.50      0.35         6
+   REGISTRYKEY       1.00      1.00      1.00         2
+          SHA1       0.25      0.67      0.36         9
+          SHA2       0.64      0.77      0.70        35
+      SOFTWARE       0.41      0.78      0.54       151
+          TIME       0.38      0.86      0.53        58
+           URL       0.74      0.88      0.80        16
+attack-pattern       0.50      0.85      0.63       147
+      campaign       0.43      0.69      0.53        13
+      identity       0.45      0.83      0.58       133
+      location       0.40      0.79      0.53       190
+       malware       0.43      0.83      0.57       191
+  threat-actor       0.47      0.87      0.61       107
+         tools       0.41      0.63      0.50        52
+ vulnerability       0.58      0.78      0.67        32
+
+     micro avg       0.44      0.80      0.57      1211
+     macro avg       0.50      0.71      0.56      1211
+  weighted avg       0.45      0.80      0.57      1211
+   samples avg       0.29      0.40      0.32      1211
+
+
+===== VALIDATION SET =====
+Micro F1: 0.5319
+Macro F1: 0.4993
+Micro Precision: 0.4017
+Micro Recall: 0.7872
+Hamming Loss: 0.0520
+
+                precision    recall  f1-score   support
+
+        DOMAIN       0.14      0.29      0.19         7
+         EMAIL       1.00      0.40      0.57         5
+      FILEPATH       0.36      0.78      0.50        32
+          IPV4       0.71      0.67      0.69        15
+ Infrastucture       0.25      0.25      0.25         4
+           MD5       0.29      0.80      0.42         5
+   REGISTRYKEY       0.00      0.00      0.00         2
+          SHA1       0.48      0.83      0.61        12
+          SHA2       0.69      0.86      0.77        21
+      SOFTWARE       0.38      0.77      0.51       129
+          TIME       0.46      0.83      0.60        60
+           URL       0.45      0.67      0.54        15
+attack-pattern       0.48      0.86      0.62       139
+      campaign       0.61      0.58      0.59        19
+      identity       0.41      0.77      0.54       131
+      location       0.33      0.83      0.47       157
+       malware       0.39      0.84      0.53       171
+  threat-actor       0.42      0.76      0.54        96
+         tools       0.30      0.60      0.40        48
+ vulnerability       0.55      0.81      0.66        27
+
+     micro avg       0.40      0.79      0.53      1095
+     macro avg       0.44      0.66      0.50      1095
+  weighted avg       0.42      0.79      0.54      1095
+   samples avg       0.25      0.35      0.28      1095
+
